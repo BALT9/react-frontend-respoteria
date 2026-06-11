@@ -20,7 +20,7 @@ function Dashboard() {
                 setClientes(clientesRes.data);
 
                 const pedidosRes = await fetch(
-                    "http://localhost:3000/pedidos"
+                    "https://nest-sistema-gestion-pedidos-resposteria.onrender.com/"
                 );
 
                 const pedidosData =
